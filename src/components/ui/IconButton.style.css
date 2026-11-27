@@ -1,0 +1,92 @@
+.icon-button-root {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.16s cubic-bezier(0.25, 0.8, 0.25, 1);
+  white-space: nowrap;
+}
+
+.icon-button-root.size-md.with-label {
+  padding: 9px 16px;
+  font-size: 13.5px;
+}
+
+.icon-button-root.size-sm.with-label {
+  padding: 6px 11px;
+  font-size: 12.5px;
+}
+
+.icon-button-root.size-md.icon-only {
+  width: 36px;
+  height: 36px;
+  font-size: 14px;
+}
+
+.icon-button-root.size-sm.icon-only {
+  width: 31px;
+  height: 31px;
+  font-size: 13px;
+}
+
+.icon-button-root.variant-default {
+  background: var(--apple-surface);
+  border-color: var(--apple-border-strong);
+  color: var(--apple-text-primary);
+}
+.icon-button-root.variant-default:hover {
+  background: #f0f0f4;
+}
+
+.icon-button-root.variant-primary {
+  background: var(--apple-blue);
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 113, 227, 0.25);
+}
+.icon-button-root.variant-primary:hover {
+  background: var(--apple-blue-hover);
+  transform: translateY(-1px);
+}
+
+.icon-button-root.variant-danger {
+  background: rgba(255, 59, 48, 0.1);
+  color: var(--apple-red);
+  border-color: rgba(255, 59, 48, 0.2);
+}
+.icon-button-root.variant-danger:hover {
+  background: var(--apple-red);
+  color: #fff;
+}
+
+.icon-button-root.variant-warning {
+  background: rgba(255, 149, 0, 0.12);
+  color: #c96f00;
+  border-color: rgba(255, 149, 0, 0.22);
+}
+.icon-button-root.variant-warning:hover {
+  background: var(--apple-orange);
+  color: #fff;
+}
+
+.icon-button-root.variant-success {
+  background: rgba(52, 199, 89, 0.13);
+  color: #1f8b3c;
+  border-color: rgba(52, 199, 89, 0.24);
+}
+.icon-button-root.variant-success:hover {
+  background: var(--apple-green);
+  color: #fff;
+}
+
+.icon-button-root.variant-ghost {
+  background: transparent;
+  color: var(--apple-text-secondary);
+}
+.icon-button-root.variant-ghost:hover {
+  background: rgba(0, 0, 0, 0.06);
+  color: var(--apple-text-primary);
+}

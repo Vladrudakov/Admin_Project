@@ -1,0 +1,277 @@
+.conferences-page-root {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.conferences-page-root .toolbar-card {
+  background: var(--apple-surface);
+  border: 1px solid var(--apple-border);
+  border-radius: var(--radius-lg);
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  box-shadow: var(--shadow-card);
+}
+
+.conferences-page-root .segmented-control {
+  display: inline-flex;
+  background: #ededf0;
+  padding: 3px;
+  border-radius: 10px;
+  gap: 2px;
+  flex-wrap: wrap;
+}
+
+.conferences-page-root .segmented-control button {
+  border: none;
+  background: transparent;
+  padding: 6px 13px;
+  border-radius: 7px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--apple-text-secondary);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.conferences-page-root .segmented-control button.active {
+  background: #ffffff;
+  color: var(--apple-text-primary);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.conferences-page-root .conferences-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.conferences-page-root .conference-card {
+  background: var(--apple-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--apple-border);
+  box-shadow: var(--shadow-card);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.conferences-page-root .conf-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.conferences-page-root .conf-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.conferences-page-root .conf-status-badge.status-live {
+  background: rgba(52, 199, 89, 0.14);
+  color: #1b7f37;
+}
+.conferences-page-root .conf-status-badge.status-scheduled {
+  background: rgba(0, 113, 227, 0.12);
+  color: var(--apple-blue);
+}
+.conferences-page-root .conf-status-badge.status-completed {
+  background: rgba(0, 0, 0, 0.07);
+  color: var(--apple-text-secondary);
+}
+
+.conferences-page-root .conf-top-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.conferences-page-root .room-code-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--apple-border);
+  background: #f5f5f7;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--apple-text-primary);
+  cursor: pointer;
+}
+
+.conferences-page-root .room-code-chip:hover {
+  background: #ebebf0;
+}
+
+.conferences-page-root .copy-mini-icon {
+  color: var(--apple-text-muted);
+  font-size: 11px;
+}
+
+.conferences-page-root .conf-title {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.conferences-page-root .conf-topic {
+  font-size: 13.5px;
+  color: var(--apple-text-secondary);
+}
+
+.conferences-page-root .conf-meta-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 12px;
+  background: #f9f9fb;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  color: var(--apple-text-secondary);
+}
+
+.conferences-page-root .conf-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.conferences-page-root .conf-capacity-box {
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+.conferences-page-root .capacity-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--apple-text-secondary);
+  margin-bottom: 6px;
+}
+
+.conferences-page-root .capacity-bar-track {
+  height: 6px;
+  background: #ededf0;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.conferences-page-root .capacity-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #0071e3, #34c759);
+  border-radius: 999px;
+}
+
+.conferences-page-root .modal-form-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.conferences-page-root .field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.conferences-page-root .field-label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--apple-text-secondary);
+}
+
+.conferences-page-root .field-input,
+.conferences-page-root .field-select {
+  width: 100%;
+  padding: 10px 13px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--apple-border-strong);
+  background: #fbfbfd;
+  font-size: 14px;
+  color: var(--apple-text-primary);
+  outline: none;
+  transition: all 0.15s ease;
+}
+
+.conferences-page-root .field-input:focus,
+.conferences-page-root .field-select:focus {
+  background: #fff;
+  border-color: var(--apple-blue);
+  box-shadow: 0 0 0 3px rgba(0, 113, 227, 0.14);
+}
+
+.conferences-page-root .form-row-2col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.conferences-page-root .form-row-3col {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 12px;
+}
+
+.conferences-page-root .modal-footer-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 8px;
+  flex-wrap: wrap;
+}
+
+.conferences-page-root .btn-secondary {
+  padding: 9px 16px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--apple-border-strong);
+  background: #f5f5f7;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--apple-text-primary);
+  cursor: pointer;
+}
+
+.conferences-page-root .btn-secondary:hover {
+  background: #e8e8ed;
+}
+
+.conferences-page-root .confirm-text {
+  font-size: 14px;
+  color: var(--apple-text-secondary);
+  line-height: 1.5;
+}
+
+@media (max-width: 960px) {
+  .conferences-page-root .conferences-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .conferences-page-root .form-row-2col,
+  .conferences-page-root .form-row-3col {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+@media (max-width: 640px) {
+  .conferences-page-root .form-row-2col,
+  .conferences-page-root .form-row-3col {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,145 @@
+.topbar-root {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(245, 245, 247, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--apple-border);
+  padding: 14px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.topbar-root .topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.topbar-root .mobile-menu-trigger {
+  display: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  border: 1px solid var(--apple-border-strong);
+  background: var(--apple-surface);
+  color: var(--apple-text-primary);
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.topbar-root .topbar-titles {
+  min-width: 0;
+}
+
+.topbar-root .topbar-title {
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--apple-text-primary);
+}
+
+.topbar-root .topbar-subtitle {
+  font-size: 13px;
+  color: var(--apple-text-secondary);
+  margin-top: 2px;
+}
+
+.topbar-root .topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.topbar-root .topbar-profile-chip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px 14px 5px 6px;
+  border-radius: 999px;
+  background: var(--apple-surface);
+  border: 1px solid var(--apple-border-strong);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  text-align: left;
+}
+
+.topbar-root .topbar-profile-chip:hover {
+  border-color: var(--apple-blue);
+  box-shadow: 0 2px 10px rgba(0, 113, 227, 0.12);
+}
+
+.topbar-root .topbar-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0071e3 0%, #5856d6 100%);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.topbar-root .topbar-profile-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar-root .topbar-profile-name {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--apple-text-primary);
+}
+
+.topbar-root .topbar-profile-role {
+  font-size: 11px;
+  color: var(--apple-blue);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+@media (max-width: 960px) {
+  .topbar-root {
+    padding: 12px 18px;
+  }
+
+  .topbar-root .mobile-menu-trigger {
+    display: inline-flex;
+  }
+
+  .topbar-root .topbar-title {
+    font-size: 18px;
+  }
+
+  .topbar-root .topbar-subtitle {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 560px) {
+  .topbar-root .topbar-subtitle {
+    display: none;
+  }
+
+  .topbar-root .topbar-profile-info {
+    display: none;
+  }
+
+  .topbar-root .topbar-profile-chip {
+    padding: 4px;
+  }
+}
